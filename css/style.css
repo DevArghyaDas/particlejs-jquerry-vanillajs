@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+body {
+  background: #000000;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+}
+.box {
+  position: fixed;
+  height: 30px;
+  width: 30px;
+}
+.box b {
+  position: fixed;
+  height: 30px;
+  width: 30px;
+  background: aquamarine;
+  border-radius: 50%;
+  animation: particle 1s infinite linear;
+}
+
+@keyframes particle {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
